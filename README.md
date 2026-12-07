@@ -1,6 +1,6 @@
 # Alumni and Job Network with Candidate Matching
 
-- **M�n h?c:** Cloud Computing (HK1 2026-2027)
-- **GVHD:** Hu?nh Xu�n Ph?ng
+- **Môn học:** Cloud Computing (HK1 đợt 2 NH 2026-2027)
+- **GVHD:** Huỳnh Xuân Phụng
 - **Tech Stack:** Next.js, Node.js (Express), PostgreSQL (pgvector)
 - **AWS Services:** Elastic Beanstalk, RDS, S3, Lambda, SNS
